@@ -128,8 +128,8 @@ test('API PUT Request', async ({ request }) => {
     const response = await request.put('https://reqres.in/api/users/7',
         {
             data: {
-                "name": "Amila",
-                "job": "SE"
+                "name": "Erandi",
+                "job": "QA"
 
             }
         }
@@ -145,7 +145,7 @@ test('API PUT Request', async ({ request }) => {
     //Then verify a perticular text is appearing in the text of the response.
 
     const text1 = await response.text();
-    expect(text1).toContain('SE');
+    expect(text1).toContain('QA');
 
 
     //write the response on the console
